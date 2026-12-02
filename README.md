@@ -1,5 +1,5 @@
 # Ex01 Django ORM Web Application
-## Date:
+## Date:2/12/26
 
 ## AIM
 To develop a Django application to store and retrieve data from a Car Inventory Database using Object Relational Mapping(ORM).
@@ -21,7 +21,8 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
-```models.py
+```
+models.py
 
 from django.db import models
 from django.contrib import admin
